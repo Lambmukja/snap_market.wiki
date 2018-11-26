@@ -2,10 +2,10 @@
 * `/member/`
     * `/member/signup/` : 회원등록 - GET(회원등록 페이지) POST(회원등록 시도)
     * `/member/login/`  : 로그인
-    * `/api/member/photographers/<pk>/ : GET - 해당 사진작가
-    * `/api/member/photographers/      : RetrieveListView
-    * `/api/member/consumers/<pk>/     : GET - 해당 소비자
-    * `/api/member/consumers/          : RetrieveListView
+    * `/api/member/photographers/<pk>/` : GET - 해당 사진작가
+    * `/api/member/photographers/`      : RetrieveListView
+    * `/api/member/consumers/<pk>/`     : GET - 해당 소비자
+    * `/api/member/consumers/`          : RetrieveListView
 * `/market/`
     * `/market/photographers/<pk>/markets/` : GET - 해당 사진작가의 모든 마켓
     * `/market/<pk>/` : GET - 해당 마켓 정보
